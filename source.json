@@ -1,0 +1,17 @@
+{
+  "name": "tokage works",
+  "id": "works.tokage.vpm",
+  "url": "https://khlizard.github.io/vpm/index.json",
+  "author": {
+    "name": "tokage works",
+    "url": "https://github.com/khlizard"
+  },
+  "description": "tokage works が作った Unity 用パッケージの一覧です。",
+  "infoLink": {
+    "text": "GitHub",
+    "url": "https://github.com/khlizard/vpm"
+  },
+  "githubRepos": [
+    "khlizard/unity-cable-generator"
+  ]
+}
