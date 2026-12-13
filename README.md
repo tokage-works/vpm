@@ -7,10 +7,12 @@ tokage works の Unity 用パッケージを、VCC（VRChat Creator Companion）
 次の URL を、VCC の「Settings > Packages > Add Repository」に入れます。ALCOM でも同じ URL を使えます。
 
 ```
-https://khlizard.github.io/vpm/index.json
+https://tokage-works.github.io/vpm/index.json
 ```
 
-[一覧のページ](https://khlizard.github.io/vpm/) の「VCC に追加する」ボタンからも入れられます。
+前の URL（`https://khlizard.github.io/vpm/index.json`）を登録したままでも、同じ一覧が届きます（[khlizard/khlizard.github.io](https://github.com/khlizard/khlizard.github.io) が 1 日 1 回、写しを出し直します）。
+
+[一覧のページ](https://tokage-works.github.io/vpm/) の「VCC に追加する」ボタンからも入れられます。
 
 追加したあと、プロジェクトの管理画面でパッケージを選びます。
 
@@ -18,7 +20,7 @@ https://khlizard.github.io/vpm/index.json
 
 | パッケージ | 内容 |
 |---|---|
-| [Procedural Cable Generator](https://github.com/khlizard/unity-cable-generator) | Collider に沿ったケーブルのメッシュを作る、Unity のエディター拡張 |
+| [Procedural Cable Generator](https://github.com/tokage-works/unity-cable-generator) | Collider に沿ったケーブルのメッシュを作る、Unity のエディター拡張 |
 
 ## 一覧の作り方
 
@@ -28,7 +30,7 @@ https://khlizard.github.io/vpm/index.json
 
 - `source.json`、`Website/`、ワークフローを変えて push したとき
 - 毎日 1 回（3:17 JST）
-- 手で回したとき：`gh workflow run build-listing.yml -R khlizard/vpm`
+- 手で回したとき：`gh workflow run build-listing.yml -R tokage-works/vpm`
 
 パッケージの新しい版を出したあと、すぐ載せたいときは手で回します。
 
